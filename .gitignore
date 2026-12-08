@@ -4,3 +4,5 @@ __pycache__/
 data/raw/
 .env
 CONTEXT.md
+Practice_Lesson_*.ipynb
+lesson*_data/
